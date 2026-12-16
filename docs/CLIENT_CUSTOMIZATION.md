@@ -1,0 +1,5 @@
+# Client handoff
+1. Change data/shop.ts identity, wordmark, colours, hours, contacts and links. Confirm all prices, egg declarations and sizes in data/products.json. Review choice surcharges in Menu and Enquiry.
+2. Replace fictional story, reviews, social previews, offers, map and FAQs with approved content. Review indexing and metadata before launch.
+3. Give Gemini the contents of IMAGE_REQUIREMENTS.md. Extract each batch outside public. Run node scripts/import-photos.mjs "path-to-extracted-folder" from the project root. It accepts PNG/JPEG, rotates, centre crops, compresses to WebP and preserves existing files. Back up and move an original first if you intend to replace it. Restart dev or rebuild. Check crops and credits. The optional isolated red velvet requires adjusting the Frame SVG mask before switching the image.
+4. Add a verified enquiry service and real contact actions only after approval. Test privacy, validation and delivery before removing sample labels. Audit Lighthouse and touch interaction on actual devices.

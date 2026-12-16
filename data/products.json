@@ -1,0 +1,605 @@
+[
+  {
+    "id": "black-forest",
+    "name": "Black Forest",
+    "category": "Cakes",
+    "price": 895,
+    "eggless": true,
+    "unit": "500 g",
+    "description": "Dark cocoa sponge, cherry compote and clouds of cream."
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry Blush",
+    "category": "Cakes",
+    "price": 945,
+    "eggless": true,
+    "unit": "500 g",
+    "description": "Fresh strawberries folded into layers of berry cream."
+  },
+  {
+    "id": "caramel",
+    "name": "Caramel Crunch",
+    "category": "Cakes",
+    "price": 825,
+    "eggless": false,
+    "unit": "500 g",
+    "description": "Golden caramel, crunchy praline and brown sugar sponge."
+  },
+  {
+    "id": "red-velvet",
+    "name": "Red Velvet",
+    "category": "Cakes",
+    "price": 850,
+    "eggless": true,
+    "unit": "500 g",
+    "description": "Layered celebration cake with a hand-finished top."
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot & Walnut",
+    "category": "Cakes",
+    "price": 790,
+    "eggless": false,
+    "unit": "500 g",
+    "description": "Layered celebration cake with a hand-finished top."
+  },
+  {
+    "id": "tiramisu",
+    "name": "Tiramisu",
+    "category": "Cakes",
+    "price": 990,
+    "eggless": false,
+    "unit": "500 g",
+    "description": "Layered celebration cake with a hand-finished top."
+  },
+  {
+    "id": "chocolate",
+    "name": "Chocolate Silk",
+    "category": "Cakes",
+    "price": 980,
+    "eggless": false,
+    "unit": "500 g",
+    "description": "Layered celebration cake with a hand-finished top."
+  },
+  {
+    "id": "lemon-cloud",
+    "name": "Lemon Cloud",
+    "category": "Cupcakes",
+    "price": 120,
+    "eggless": true,
+    "unit": "2 pieces",
+    "description": "Small sponge cakes with hand-piped frosting."
+  },
+  {
+    "id": "raspberry-swirl",
+    "name": "Raspberry Swirl",
+    "category": "Cupcakes",
+    "price": 145,
+    "eggless": true,
+    "unit": "2 pieces",
+    "description": "Small sponge cakes with hand-piped frosting."
+  },
+  {
+    "id": "double-cocoa",
+    "name": "Double Cocoa",
+    "category": "Cupcakes",
+    "price": 130,
+    "eggless": false,
+    "unit": "2 pieces",
+    "description": "Small sponge cakes with hand-piped frosting."
+  },
+  {
+    "id": "mango-cream",
+    "name": "Mango Cream",
+    "category": "Cupcakes",
+    "price": 140,
+    "eggless": true,
+    "unit": "2 pieces",
+    "description": "Small sponge cakes with hand-piped frosting."
+  },
+  {
+    "id": "vanilla-bean",
+    "name": "Vanilla Bean",
+    "category": "Cupcakes",
+    "price": 115,
+    "eggless": false,
+    "unit": "2 pieces",
+    "description": "Small sponge cakes with hand-piped frosting."
+  },
+  {
+    "id": "mocha-rose",
+    "name": "Mocha Rose",
+    "category": "Cupcakes",
+    "price": 150,
+    "eggless": false,
+    "unit": "2 pieces",
+    "description": "Small sponge cakes with hand-piped frosting."
+  },
+  {
+    "id": "classic-tiramisu-cup",
+    "name": "Classic Tiramisu Cup",
+    "category": "Tiramisu & Desserts",
+    "price": 290,
+    "eggless": false,
+    "unit": "1 portion",
+    "description": "An individually portioned dessert from our chilled counter."
+  },
+  {
+    "id": "pistachio-tiramisu",
+    "name": "Pistachio Tiramisu",
+    "category": "Tiramisu & Desserts",
+    "price": 350,
+    "eggless": false,
+    "unit": "1 portion",
+    "description": "An individually portioned dessert from our chilled counter."
+  },
+  {
+    "id": "berry-pavlova",
+    "name": "Berry Pavlova",
+    "category": "Tiramisu & Desserts",
+    "price": 320,
+    "eggless": false,
+    "unit": "1 portion",
+    "description": "An individually portioned dessert from our chilled counter."
+  },
+  {
+    "id": "chocolate-mousse",
+    "name": "Chocolate Mousse",
+    "category": "Tiramisu & Desserts",
+    "price": 260,
+    "eggless": false,
+    "unit": "1 portion",
+    "description": "An individually portioned dessert from our chilled counter."
+  },
+  {
+    "id": "mango-panna-cotta",
+    "name": "Mango Panna Cotta",
+    "category": "Tiramisu & Desserts",
+    "price": 245,
+    "eggless": false,
+    "unit": "1 portion",
+    "description": "An individually portioned dessert from our chilled counter."
+  },
+  {
+    "id": "lemon-tart",
+    "name": "Lemon Tart",
+    "category": "Tiramisu & Desserts",
+    "price": 220,
+    "eggless": false,
+    "unit": "1 portion",
+    "description": "An individually portioned dessert from our chilled counter."
+  },
+  {
+    "id": "croissant",
+    "name": "Butter Croissant",
+    "category": "Pastries",
+    "price": 140,
+    "eggless": true,
+    "unit": "1 piece",
+    "description": "Baked fresh for the morning pastry counter."
+  },
+  {
+    "id": "pain-au-chocolat",
+    "name": "Pain au Chocolat",
+    "category": "Pastries",
+    "price": 195,
+    "eggless": true,
+    "unit": "1 piece",
+    "description": "Baked fresh for the morning pastry counter."
+  },
+  {
+    "id": "apple-danish",
+    "name": "Apple Danish",
+    "category": "Pastries",
+    "price": 175,
+    "eggless": false,
+    "unit": "1 piece",
+    "description": "Baked fresh for the morning pastry counter."
+  },
+  {
+    "id": "almond-croissant",
+    "name": "Almond Croissant",
+    "category": "Pastries",
+    "price": 210,
+    "eggless": true,
+    "unit": "1 piece",
+    "description": "Baked fresh for the morning pastry counter."
+  },
+  {
+    "id": "vanilla-millefeuille",
+    "name": "Vanilla Millefeuille",
+    "category": "Pastries",
+    "price": 260,
+    "eggless": false,
+    "unit": "1 piece",
+    "description": "Baked fresh for the morning pastry counter."
+  },
+  {
+    "id": "cinnamon-roll",
+    "name": "Cinnamon Roll",
+    "category": "Pastries",
+    "price": 165,
+    "eggless": false,
+    "unit": "1 piece",
+    "description": "Baked fresh for the morning pastry counter."
+  },
+  {
+    "id": "sourdough",
+    "name": "Country Sourdough",
+    "category": "Breads",
+    "price": 240,
+    "eggless": true,
+    "unit": "1 loaf",
+    "description": "Slow proofed in small batches for a tender crumb."
+  },
+  {
+    "id": "olive-focaccia",
+    "name": "Olive Focaccia",
+    "category": "Breads",
+    "price": 260,
+    "eggless": true,
+    "unit": "1 loaf",
+    "description": "Slow proofed in small batches for a tender crumb."
+  },
+  {
+    "id": "milk-loaf",
+    "name": "Milk Loaf",
+    "category": "Breads",
+    "price": 165,
+    "eggless": false,
+    "unit": "1 loaf",
+    "description": "Slow proofed in small batches for a tender crumb."
+  },
+  {
+    "id": "rye-boule",
+    "name": "Rye Boule",
+    "category": "Breads",
+    "price": 295,
+    "eggless": true,
+    "unit": "1 loaf",
+    "description": "Slow proofed in small batches for a tender crumb."
+  },
+  {
+    "id": "seeded-baguette",
+    "name": "Seeded Baguette",
+    "category": "Breads",
+    "price": 175,
+    "eggless": false,
+    "unit": "1 loaf",
+    "description": "Slow proofed in small batches for a tender crumb."
+  },
+  {
+    "id": "brioche",
+    "name": "Brioche",
+    "category": "Breads",
+    "price": 245,
+    "eggless": false,
+    "unit": "1 loaf",
+    "description": "Slow proofed in small batches for a tender crumb."
+  },
+  {
+    "id": "cookies",
+    "name": "Sea Salt Cookies",
+    "category": "Cookies",
+    "price": 290,
+    "eggless": true,
+    "unit": "4 cookies",
+    "description": "A sharing pack from our biscuit tins."
+  },
+  {
+    "id": "hazelnut-sables",
+    "name": "Hazelnut Sablés",
+    "category": "Cookies",
+    "price": 320,
+    "eggless": true,
+    "unit": "4 cookies",
+    "description": "A sharing pack from our biscuit tins."
+  },
+  {
+    "id": "oat-raisin",
+    "name": "Oat Raisin",
+    "category": "Cookies",
+    "price": 240,
+    "eggless": false,
+    "unit": "4 cookies",
+    "description": "A sharing pack from our biscuit tins."
+  },
+  {
+    "id": "ginger-snaps",
+    "name": "Ginger Snaps",
+    "category": "Cookies",
+    "price": 210,
+    "eggless": true,
+    "unit": "4 cookies",
+    "description": "A sharing pack from our biscuit tins."
+  },
+  {
+    "id": "butter-shortbread",
+    "name": "Butter Shortbread",
+    "category": "Cookies",
+    "price": 270,
+    "eggless": false,
+    "unit": "4 cookies",
+    "description": "A sharing pack from our biscuit tins."
+  },
+  {
+    "id": "pistachio-biscotti",
+    "name": "Pistachio Biscotti",
+    "category": "Cookies",
+    "price": 325,
+    "eggless": false,
+    "unit": "4 cookies",
+    "description": "A sharing pack from our biscuit tins."
+  },
+  {
+    "id": "fudge-square",
+    "name": "Fudge Square",
+    "category": "Brownies",
+    "price": 160,
+    "eggless": true,
+    "unit": "1 square",
+    "description": "A rich centre beneath a delicate crackled top."
+  },
+  {
+    "id": "walnut-brownie",
+    "name": "Walnut Brownie",
+    "category": "Brownies",
+    "price": 185,
+    "eggless": true,
+    "unit": "1 square",
+    "description": "A rich centre beneath a delicate crackled top."
+  },
+  {
+    "id": "espresso-brownie",
+    "name": "Espresso Brownie",
+    "category": "Brownies",
+    "price": 175,
+    "eggless": false,
+    "unit": "1 square",
+    "description": "A rich centre beneath a delicate crackled top."
+  },
+  {
+    "id": "cheesecake-brownie",
+    "name": "Cheesecake Brownie",
+    "category": "Brownies",
+    "price": 210,
+    "eggless": true,
+    "unit": "1 square",
+    "description": "A rich centre beneath a delicate crackled top."
+  },
+  {
+    "id": "hazelnut-blondie",
+    "name": "Hazelnut Blondie",
+    "category": "Brownies",
+    "price": 195,
+    "eggless": false,
+    "unit": "1 square",
+    "description": "A rich centre beneath a delicate crackled top."
+  },
+  {
+    "id": "triple-chocolate",
+    "name": "Triple Chocolate",
+    "category": "Brownies",
+    "price": 220,
+    "eggless": false,
+    "unit": "1 square",
+    "description": "A rich centre beneath a delicate crackled top."
+  },
+  {
+    "id": "macarons",
+    "name": "Coffee Macarons",
+    "category": "Macarons",
+    "price": 360,
+    "eggless": false,
+    "unit": "6 pieces",
+    "description": "Delicate almond shells with a smooth filling."
+  },
+  {
+    "id": "rose-macarons",
+    "name": "Rose Macarons",
+    "category": "Macarons",
+    "price": 395,
+    "eggless": false,
+    "unit": "6 pieces",
+    "description": "Delicate almond shells with a smooth filling."
+  },
+  {
+    "id": "pistachio-macarons",
+    "name": "Pistachio Macarons",
+    "category": "Macarons",
+    "price": 450,
+    "eggless": false,
+    "unit": "6 pieces",
+    "description": "Delicate almond shells with a smooth filling."
+  },
+  {
+    "id": "lemon-macarons",
+    "name": "Lemon Macarons",
+    "category": "Macarons",
+    "price": 360,
+    "eggless": false,
+    "unit": "6 pieces",
+    "description": "Delicate almond shells with a smooth filling."
+  },
+  {
+    "id": "salted-caramel-macarons",
+    "name": "Salted Caramel Macarons",
+    "category": "Macarons",
+    "price": 390,
+    "eggless": false,
+    "unit": "6 pieces",
+    "description": "Delicate almond shells with a smooth filling."
+  },
+  {
+    "id": "cassis-macarons",
+    "name": "Cassis Macarons",
+    "category": "Macarons",
+    "price": 415,
+    "eggless": false,
+    "unit": "6 pieces",
+    "description": "Delicate almond shells with a smooth filling."
+  },
+  {
+    "id": "paneer-puff",
+    "name": "Paneer Puff",
+    "category": "Savouries",
+    "price": 110,
+    "eggless": true,
+    "unit": "1 piece",
+    "description": "A warm bakery snack for afternoon tea."
+  },
+  {
+    "id": "spinach-quiche",
+    "name": "Spinach Quiche",
+    "category": "Savouries",
+    "price": 210,
+    "eggless": true,
+    "unit": "1 piece",
+    "description": "A warm bakery snack for afternoon tea."
+  },
+  {
+    "id": "corn-pocket",
+    "name": "Corn Pocket",
+    "category": "Savouries",
+    "price": 125,
+    "eggless": false,
+    "unit": "1 piece",
+    "description": "A warm bakery snack for afternoon tea."
+  },
+  {
+    "id": "mushroom-tart",
+    "name": "Mushroom Tart",
+    "category": "Savouries",
+    "price": 195,
+    "eggless": true,
+    "unit": "1 piece",
+    "description": "A warm bakery snack for afternoon tea."
+  },
+  {
+    "id": "pesto-twist",
+    "name": "Pesto Twist",
+    "category": "Savouries",
+    "price": 140,
+    "eggless": false,
+    "unit": "1 piece",
+    "description": "A warm bakery snack for afternoon tea."
+  },
+  {
+    "id": "cheddar-scone",
+    "name": "Cheddar Scone",
+    "category": "Savouries",
+    "price": 150,
+    "eggless": false,
+    "unit": "1 piece",
+    "description": "A warm bakery snack for afternoon tea."
+  },
+  {
+    "id": "flat-white",
+    "name": "Flat White",
+    "category": "Beverages",
+    "price": 165,
+    "eggless": true,
+    "unit": "250 ml",
+    "description": "Prepared to order at our coffee bar."
+  },
+  {
+    "id": "iced-mocha",
+    "name": "Iced Mocha",
+    "category": "Beverages",
+    "price": 220,
+    "eggless": true,
+    "unit": "250 ml",
+    "description": "Prepared to order at our coffee bar."
+  },
+  {
+    "id": "masala-chai",
+    "name": "Masala Chai",
+    "category": "Beverages",
+    "price": 95,
+    "eggless": true,
+    "unit": "250 ml",
+    "description": "Prepared to order at our coffee bar."
+  },
+  {
+    "id": "cold-brew",
+    "name": "Cold Brew",
+    "category": "Beverages",
+    "price": 185,
+    "eggless": true,
+    "unit": "250 ml",
+    "description": "Prepared to order at our coffee bar."
+  },
+  {
+    "id": "hot-chocolate",
+    "name": "Hot Chocolate",
+    "category": "Beverages",
+    "price": 215,
+    "eggless": true,
+    "unit": "250 ml",
+    "description": "Prepared to order at our coffee bar."
+  },
+  {
+    "id": "peach-iced-tea",
+    "name": "Peach Iced Tea",
+    "category": "Beverages",
+    "price": 160,
+    "eggless": true,
+    "unit": "250 ml",
+    "description": "Prepared to order at our coffee bar."
+  },
+  {
+    "id": "afternoon-tea-box",
+    "name": "Afternoon Tea Box",
+    "category": "Gift Hampers",
+    "price": 1200,
+    "eggless": false,
+    "unit": "1 box",
+    "description": "Hand packed with tissue and a satin ribbon."
+  },
+  {
+    "id": "coffee-cookies",
+    "name": "Coffee & Cookies",
+    "category": "Gift Hampers",
+    "price": 890,
+    "eggless": false,
+    "unit": "1 box",
+    "description": "Hand packed with tissue and a satin ribbon."
+  },
+  {
+    "id": "chocolate-library",
+    "name": "Chocolate Library",
+    "category": "Gift Hampers",
+    "price": 1450,
+    "eggless": false,
+    "unit": "1 box",
+    "description": "Hand packed with tissue and a satin ribbon."
+  },
+  {
+    "id": "brunch-basket",
+    "name": "Brunch Basket",
+    "category": "Gift Hampers",
+    "price": 1590,
+    "eggless": false,
+    "unit": "1 box",
+    "description": "Hand packed with tissue and a satin ribbon."
+  },
+  {
+    "id": "macaron-tower",
+    "name": "Macaron Tower",
+    "category": "Gift Hampers",
+    "price": 2100,
+    "eggless": false,
+    "unit": "1 box",
+    "description": "Hand packed with tissue and a satin ribbon."
+  },
+  {
+    "id": "birthday-treat-box",
+    "name": "Birthday Treat Box",
+    "category": "Gift Hampers",
+    "price": 1190,
+    "eggless": false,
+    "unit": "1 box",
+    "description": "Hand packed with tissue and a satin ribbon."
+  }
+]

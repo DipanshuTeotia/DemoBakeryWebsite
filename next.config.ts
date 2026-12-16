@@ -1,7 +1,9 @@
+import fs from "node:fs"
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  env: { NEXT_PUBLIC_PHOTOS: fs.readdirSync("public/cake").join(",") },
+  devIndicators: false,
   experimental: {
     agentFeedback: true,
   },
@@ -18,3 +20,5 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+

@@ -1,13 +1,7 @@
-import Footersection from "@/components/Footersection";
-import Herosection from "@/components/Herosection";
-import Navbar from "@/components/Navbar";
-
-export default function Home() {
-  return (
-    <main>
-      <Navbar />
-      <Herosection />
-      <Footersection />
-    </main>
-  );
-}
+import Hero,{Frame} from "@/components/Herosection"
+import Menu,{Photo} from "@/components/Menu"
+import Link from "next/link"
+export default function Home(){return <><Hero/><section><small>From the counter</small><h2>Bestsellers</h2><Menu featured/></section>
+<section className="split" id="story"><Frame/><div><small>Our story</small><h2>The last slice</h2><p>Our first birthday cake came out of a family oven. By the time we found the camera, there was just one slice left.</p><p>We still bake in small batches, simmer our own cherry compote and save the crisp edges for the kitchen crew.</p><Link className="btn" href="/custom">Design a cake ↗</Link></div></section>
+<section id="gallery"><small>Gallery</small><h2>At the bakery</h2><div className="grid">{["rainbow","macarons","chocolate"].map((id,i)=><Photo key={id} id={id} alt={["Rainbow sprinkle cake","Macarons with coffee beans","Chocolate cake with roses"][i]}/>)}</div></section>
+<section className="split"><div><small>Sample testimonials</small><blockquote>“You could taste the tart cherries through all that cream.”<br/>— Mira</blockquote><blockquote>“Even the birthday candles matched the frosting.”<br/>— Dev</blockquote></div><div><h2>Questions</h2>{[["How early should I order?","Allow two days for menu cakes and a week for custom designs."],["Do you bake eggless cakes?","Yes. Choose Eggless on the menu. We use a shared kitchen."],["Where can I collect?","Find pickup hours and directions on our contact page."]].map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}<Link href="/contact">Contact us ↗</Link></div></section></>}

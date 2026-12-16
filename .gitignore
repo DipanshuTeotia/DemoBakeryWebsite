@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Original Gemini photographs
+/public/cake/Gemini_Generated_Image_*
+
+# IDE and Python cache
+/.idea/
+__pycache__/
+*.pyc
